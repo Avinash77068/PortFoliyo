@@ -23,7 +23,7 @@ export function About() {
             />
             <div className="surface-panel overflow-hidden rounded-2xl p-2">
               <Image
-                src={profile.photo}
+                src={"https://media.licdn.com/dms/image/v2/D5603AQFc4qMMkJ1A7g/profile-displayphoto-scale_400_400/B56ZpTyyQNHQAg-/0/1762342414854?e=1798070400&v=beta&t=HxqogVZUUO8K-phu44--OBj1TleWcGTYDSYtOjI-z5c"}
                 alt={`Portrait of ${profile.name}`}
                 width={720}
                 height={722}
